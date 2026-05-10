@@ -1,0 +1,89 @@
+body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fffafc;
+      color: #5e4b56;
+    }
+
+    header {
+      background-color: #fbe7ff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 20px 40px;
+    }
+
+    header img.logo {
+      height: 60px;
+    }
+
+    nav a {
+      margin-left: 30px;
+      text-decoration: none;
+      color: #a564b8;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #fbe7ff, #fff5cc);
+      padding: 80px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #705c68;
+    }
+
+    .section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .section h2 {
+      color: #a564b8;
+      margin-bottom: 20px;
+    }
+
+    .cardapio {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .item {
+      background: #fff5ff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+    }
+
+    .item h4 {
+      margin: 0 0 10px 0;
+      color: #7a448a;
+    }
+
+    .item p {
+      margin: 0;
+      font-size: 0.95rem;
+    }
+
+    .contato {
+      background: #fff5cc;
+      border-radius: 12px;
+      padding: 30px;
+    }
+
+    footer {
+      background-color: #fbe7ff;
+      padding: 20px;
+      text-align: center;
+      color: #5e4b56;
+      font-size: 0.9rem;
+    }
